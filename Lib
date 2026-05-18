@@ -1,0 +1,8 @@
+the-small-trader/
+├── README.md
+├── pubspec.yaml
+└── lib/
+    ├── main.dart
+    ├── chart_screen.dart
+    └── services/
+        └── market_data_service.dart
